@@ -96,6 +96,14 @@ Avoid pointing the sensor at soft or sharply angled surfaces. Secure the wiring 
 
 Make sure the object is within the useful operating range and that the ECHO pin is configured as an input.
 
+## Related learning resources
+
+For a step-by-step explanation of the HC-SR04 sensor, wiring, distance measurement, and example applications, read the [Arduino ultrasonic sensor projects guide](https://vayuyaan.com/blog/top-10-ultrasonic-sensor-projects-for-engineering-students/).
+
+For a beginner-friendly introduction to Arduino Uno R3, including board features, setup, and programming basics, see the [Arduino Uno R3 beginner guide](https://vayuyaan.com/blog/arduino-uno-r3-complete-guide-for-beginners/).
+
+For the hardware used in these examples, see the [HC-SR04 ultrasonic sensor module](https://vayuyaan.com/).
+
 ## Useful resources
 
 - [Vayuyaan ultrasonic sensor projects guide](https://vayuyaan.com/blog/top-10-ultrasonic-sensor-projects-for-engineering-students/)
