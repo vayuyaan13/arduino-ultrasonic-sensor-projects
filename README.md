@@ -116,3 +116,7 @@ Ideas, corrections and additional beginner-friendly projects are welcome.
 ## License
 
 This project is licensed under the MIT License.
+
+## Further reading
+
+For wiring details, pin functions, distance measurement, and common HC-SR04 troubleshooting, see the [HC-SR04 ultrasonic sensor guide](https://vayuyaan.com/blog/learn-everything-about-ultrasonic-sensor-hc-sr04/).
