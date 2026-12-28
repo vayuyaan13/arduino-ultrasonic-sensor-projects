@@ -1,3 +1,14 @@
+---
+title: "Smart Dustbin Using Arduino and HC-SR04"
+description: "Make an automatic smart dustbin with Arduino, an HC-SR04 ultrasonic sensor and a servo motor. Understand the detection and lid-control sequence."
+excerpt: "Build a touch-free smart dustbin that detects a hand near the lid and opens it with a servo motor controlled by Arduino."
+featured_image: "../images/smart-dustbin-featured.svg"
+image_alt: "Arduino smart dustbin with ultrasonic hand detection and an automatically opening lid"
+---
+
+![Arduino smart dustbin with ultrasonic sensor and servo-operated lid](../images/smart-dustbin-featured.svg)
+
+
 # Smart Dustbin Using Arduino and HC-SR04
 
 A smart dustbin can use an HC-SR04 to detect a hand near the lid and a servo motor to open the lid automatically.
@@ -10,6 +21,10 @@ A smart dustbin can use an HC-SR04 to detect a hand near the lid and a servo mot
 - Breadboard
 - Jumper wires
 - Suitable power source
+
+
+
+![Smart dustbin mechanism showing ultrasonic hand detection and servo lid movement](../images/smart-dustbin-mechanism.svg)
 
 ## Basic workflow
 
